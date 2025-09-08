@@ -30,6 +30,16 @@ p, a, button,label,select,textarea,span{
 }
 
 /*4. Desktop */
+header{
+    width: 100%;
+    position: relative;
+    height: 100vh;
+    background: url("../img/fondo.png");
+    background-size: cover;
+    /* background-position: center; */
+    background-position-x: center;
+    background-position-y: bottom;
+}
 
 /*5. tablet */
 @media screen and (min-width:768px) and (max-width: 1080px){
