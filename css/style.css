@@ -22,7 +22,7 @@ p, a, button,label,select,textarea,span{
     --gray-color: #f7f7f7;
     --white-color: #fff;
     --dark-color: #1e1e1e;
-    --fs-tittle1: 80px;
+    --fs-tittle1: 66px;
     --fs-tittle2: 42px;
     --fs-tittle3: 24px;
     --fs-tittle4: 18px;
@@ -33,12 +33,111 @@ p, a, button,label,select,textarea,span{
 header{
     width: 100%;
     position: relative;
-    height: 100vh;
+    height: 170vh;
     background: url("../img/fondo.png");
     background-size: cover;
     /* background-position: center; */
     background-position-x: center;
     background-position-y: bottom;
+    padding-top: 40px;
+}
+
+.bg-transparente{
+    background: transparent;
+}
+
+header nav .logo{
+    color: var(--white-color);
+    font-weight: 700;
+    font-size: 26px;
+    transition: .5s;
+}
+
+header nav .logo:hover{
+    color: var(--white-color);
+    transform: scale(1.2);
+}
+
+#navbarNav li a{
+    color: var(--white-color);
+    font-size: var(--fs-text);
+    margin: 0 15px;
+    padding: 10px;
+    border-bottom: 1px solid transparent;
+    transition: .5s;
+}
+
+#navbarNav li a:hover{
+    border-bottom: 1px solid var(--white-color);
+}
+
+header .bag-botton{
+    background: transparent;
+    border: none;
+    color: var(--white-color);
+    font-size: 26px;
+}
+
+header .bag-botton .counter-products{
+    width: 20px;
+    height: 24px;
+    background: var(--primary-color);
+    color: var(--white-color);
+    font-size: var(--fs-text);
+    border-radius: 50%;
+    position: absolute;
+    bottom: 15%;
+    right: 76px;
+}
+
+#hero{
+    width: 100%;
+    text-align: center;
+    padding: 90px;
+}
+
+#hero h2{
+    font-size: var(--fs-tittle1);
+    color: var(--white-color);
+    font-weight: 700;
+}
+
+#hero p{
+    color: var(--white-color);
+    font-size: var(--fs-text);
+    padding: 36px 200px;
+}
+
+#hero form{
+    width: 400px;
+    position: relative;
+    margin: 0 auto;
+}
+
+#hero form input{
+    border-radius: 30px;
+    padding: 15px 54px 15px 20px;
+    width: 360px;
+    font-size: var(--fs-tittle4);
+    border: 2px solid #fff;
+    background: #ffffff4b;
+    outline: none;
+}
+
+#hero form input::placeholder{
+    color: var(--white-color);
+}
+
+#hero form button{
+    width: 40px;
+    height: 40px;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 58px;
+    color: var(--white-color);
+    position: absolute;
+    top: 18%;
+    right: 8%;
 }
 
 /*5. tablet */
