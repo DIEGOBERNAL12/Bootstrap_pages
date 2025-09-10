@@ -306,6 +306,72 @@ header .bag-botton .counter-products{
     color: #0d1b39;
 }
 
+#experiences{
+    width: 100%;
+    position: relative;
+    padding: 140px 0;
+}
+
+#experiences .cont-imagen img{
+    box-shadow: -15px 16px 19px -10px #af7d43;
+}
+
+#experiences .cont-imagen{
+    position: relative;
+    left: -20px;
+}
+
+#experiences .cont-imagen::before{
+    content: "";
+    width: 400px;
+    height: 400px;
+    background: #f7f7f7;
+    position: absolute;
+    z-index: -1;
+    top: -60px;
+    border-radius: 20px;
+}
+
+#experiences .cont-imagen::after{
+    content: "";
+    width: 600px;
+    height: 360px;
+    background: #f7f7f7;
+    position: absolute;
+    z-index: -1;
+    top: 45px;
+    left: 70px;
+    border-radius: 20px;
+}
+
+#experiences .cont-info{
+    padding: 20px 100px 0 80px;
+}
+
+#experiences .cont-info h3{
+    color: var(--primary-color);
+    text-transform: uppercase;
+}
+
+#experiences .cont-info h2{
+    font-size: var(--fs-tittle2);
+    font-weight: 700;
+    color: var(--dark-color);
+    margin-bottom: 40px;
+    text-transform: capitalize;
+}
+
+#experiences .cont-info p{
+    font-size: var(--fs-text);
+    color: var(--dark-color);
+    margin-top: 20px;
+}
+
+#experiences .cont-info a{
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
 /*5. tablet */
 @media screen and (min-width:768px) and (max-width: 1080px){
 
