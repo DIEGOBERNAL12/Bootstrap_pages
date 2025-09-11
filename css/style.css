@@ -532,6 +532,79 @@ header .bag-botton .counter-products{
     color: #0d1b39;
 }
 
+#reviews .slick-slide{
+    display: flex;
+    justify-content: center;
+}
+
+/* footer */
+
+footer{
+    background: #f7f7f7;
+}
+
+footer .file1{
+    margin-top: 50px;
+}
+
+footer .file2{
+    margin-top: 50px;
+    padding: 20px 0;
+}
+
+footer .file2 h5{
+    margin-bottom: 18px;
+}
+
+footer .file3{
+    margin-top: 50px;
+    padding: 20px 0 0 40px;
+}
+
+footer .file4{
+    margin-top: 50px;
+    padding: 20px 0 0 40px;
+}
+
+footer #logo{
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 700;
+    font-size: 26px;
+    display: block;
+}
+
+footer h5{
+    color: var(--primary-color);
+    font-size: var(--fs-tittle4);
+}
+
+footer .file1 p{
+    margin-top: 26px;
+    font-size: var(--fs-text);
+    padding-right: 150px;
+
+}
+
+footer a{
+    color: var(--dark-color);
+    text-decoration: none;
+    display: block;
+    margin: 15px 0 15px 0;
+}
+
+footer span{
+    margin-left: 10px;
+}
+
+footer .miyu{
+    padding: 20px;
+}
+
+footer .miyu p{
+    padding: 16px;
+}
+
 /*5. tablet */
 @media screen and (min-width:768px) and (max-width: 1080px){
 
