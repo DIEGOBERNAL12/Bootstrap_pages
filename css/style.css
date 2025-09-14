@@ -608,6 +608,60 @@ footer .miyu p{
 /*5. tablet */
 @media screen and (min-width:768px) and (max-width: 1080px){
 
+    header{
+        height: 100vh;
+    }
+
+    html, body {
+        overflow-x: hidden;
+    }
+
+    #experiences .cont-imagen img{
+        width: 500px;
+    }
+
+    #experiences .cont-imagen::after{
+        left: -40px;
+    }
+
+    #experiences .cont-imagen::before{
+        top: -40px;
+        right: 20px;
+    }
+
+    #experiences .cont-info h3{
+        font-size: 18px;
+    }
+
+    #experiences .cont-info h2{
+        font-size: 32px;
+    }
+
+    #materials .cont-info h3{
+        font-size: 18px;
+    }
+
+    #materials .cont-info h2{
+        font-size: 32px;
+    }
+
+    #materials .cont-info p{
+        padding-right: 100px;
+    }
+
+    #materials .cont-imagenes #img-1{
+        width: 190px;
+    }
+
+    #materials .cont-imagenes #img-2{
+        width: 180px;
+    }
+
+    #materials .cont-imagenes #img-3{
+        width: 340px;
+    }
+
+
 }
 /*6. smarphone */
 @media screen and (min-width:320px) and (max-width:767px){
