@@ -5,14 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Panto_show</title>
+    <!-- Aos Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <!-- Slick CSS -->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
     <link rel="stylesheet" type="text/css"
         href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
-    <!-- Aos Animation -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <!-- Estilos Propios -->
     <link rel="stylesheet" href="css/style.css">
 
@@ -20,7 +20,7 @@
 
 <body>
     <header>
-        <nav class="navbar navbar-expand-lg bg-transparente">
+        <nav class="navbar navbar-expand-lg bg-transparent">
             <div class="container">
 
                 <a class="navbar-brand logo" href="#">Panto</a>
@@ -31,22 +31,25 @@
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
                     <ul class="navbar-nav">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Furniture</a>
+                            <a class="nav-link active" aria-current="page" href="#choosing-us">Choosing Us</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Shop</a>
+                            <a class="nav-link" href="#products">products</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">About Us</a>
+                            <a class="nav-link" href="#experiences">Experiences</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Contacts</a>
+                            <a class="nav-link" href="#materials">Materials</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#reviews">Testimonials</a>
                         </li>
 
                     </ul>
@@ -58,7 +61,7 @@
         </nav>
 
         <div id="hero">
-            <div id="carouselHeroSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+            <div id="carouselHeroSlidesOnly" data-aos="fade-down" data-aos-duration="2000" class="carousel slide" data-bs-ride="carousel">
                 <div class="carousel-inner">
                     <div class="carousel-item active">
                         <h2>Make your interior more minimalistic & modern</h2>
@@ -75,7 +78,7 @@
                 </div>
             </div>
 
-            <form action="#">
+            <form action="#" data-aos="fade-up" data-aos-duration="3000">
                 <input type="text" placeholder="Search Furniture">
                 <button><i class="bi bi-search"></i></button>
             </form>
@@ -89,19 +92,19 @@
                     <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration="2000">
                         <h2>Why <br> Choosing Us</h2>
                     </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-duration="2000">
+                    <div class="col-lg-3 col-md-6"  data-aos="fade-down" data-aos-delay="300" data-aos-duration="2000">
                         <h3>Luxury Facilities</h3>
                         <p>The advantage of hiring a workspace with us is that givees you comfortable service and
                             all-around facilities.</p>
                         <a href="">More Info <img src="img/Vector.png" alt=""></a>
                     </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-duration="2000">
+                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-delay="600" data-aos-duration="2000">
                         <h3>Affordable Price</h3>
                         <p>You can get a workspace of the highst quality at an Affordable price and still enjoy the
                             facilitiesthat are aly here.</p>
                         <a href="">More Info <img src="img/Vector.png" alt=""></a>
                     </div>
-                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-duration="2000">
+                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-delay="900" data-aos-duration="2000">
                         <h3>Many Choices</h3>
                         <p>We provide many unique work space chances so that you can choose the workspaceto your liking.
                         </p>
@@ -838,7 +841,7 @@
         <section id="experiences">
             <div class="container-fluid">
                 <div class="row">
-                    <div class="col-md-6 cont-imagen" data-aos="zoom-out" data-aos-duration="2000">
+                    <div class="col-md-6 cont-imagen">
                         <img src="img/section3.png" alt="">
                     </div>
                     <div class="col-md-6 cont-info">
@@ -865,9 +868,9 @@
                     </div>
                     <div class="col-md-6 cont-imagenes">
                         <div class="row">
-                            <div class="col-md-4"><img id="img-1" src="img/Rectangle 1450 (1).png" alt="" data-aos="zoom-in" data-aos-duration="2000"><img
-                                    id="img-2" src="img/Rectangle 1450.png" alt="" data-aos="zoom-in" data-aos-duration="2000"></div>
-                            <div class="col-md-8"><img id="img-3" src="img/Rectangle 1446.png" alt="" data-aos="zoom-in" data-aos-duration="2000"></div>
+                            <div class="col-md-4"><img id="img-1" src="img/Rectangle 1450 (1).png" alt=""><img
+                                    id="img-2" src="img/Rectangle 1450.png" alt=""></div>
+                            <div class="col-md-8"><img id="img-3" src="img/Rectangle 1446.png" alt=""></div>
                         </div>
                     </div>
                 </div>
@@ -954,24 +957,24 @@
     <footer>
         <div class="container">
             <div class="row">
-                <div class="col-lg-5 file1">
+                <div class="col-lg-5 col-md-5 file1">
                     <a id="logo" href="">Panto</a>
                     <p>The advantage of hiring a workspace with us is that givees you comfortable service and all-around
                         facilities.</p>
                 </div>
-                <div class="col-lg-2 file2">
+                <div class="col-lg-2 col-md-2 file2">
                     <h5>Services</h5>
                     <p>Email Marketing</p>
                     <p>Compaigns</p>
                     <p>Branding</p>
                 </div>
-                <div class="col-lg-2 file3">
+                <div class="col-lg-2 col-md-3 file3">
                     <h5>Furniture</h5>
                     <a href="">Beds</a>
                     <a href="">Chair</a>
                     <a href="">All</a>
                 </div>
-                <div class="col-lg-3 file4">
+                <div class="col-lg-3 col-md-2 file4">
                     <h5>Follow Us</h5>
                     <a href=""><i class="bi bi-facebook"></i><span>Facebook</span></a>
                     <a href=""><i class="bi bi-twitter"></i><span>Twitter</span></a>
@@ -979,33 +982,31 @@
                 </div>
             </div>
             <div class="row miyu">
-                <div class="col-lg-8">
+                <div class="col-lg-8 col-md-4">
                     <p>Copyright © 2025</p>
                 </div>
-                <div class="col-lg-2">
+                <div class="col-lg-2 col-md-4">
                     <a href="">Terms & Conditions</a>
                 </div>
-                <div class="col-lg-2">
+                <div class="col-lg-2 col-md-4">
                     <a href="">Privacy Policy</a>
                 </div>
             </div>
         </div>
     </footer>
 
+    <!-- Aos Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <!-- jQuery (requerido por Slick) -->
+    <!-- jQuery (requerido por Slick) -->   
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <!-- Slick JS -->
     <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
-    <!-- Aos Animation -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <!-- Estilos Propios -->
     <script src="js/main.js"></script>
-    <script>
-        AOS.init();
-    </script>
 </body>
 
 </html>
