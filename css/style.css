@@ -8,16 +8,27 @@
 @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css");
 
 /* Estilos generales */
-h1, h2, h3, h4, h5, h6{
-    font-family:"Montserrat", sans-serif;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Montserrat", sans-serif;
 }
 
-p, a, button,label,select,textarea,span{
+p,
+a,
+button,
+label,
+select,
+textarea,
+span {
     font-family: "Raleway", sans-serif;
 }
 
 /* 3. Variables */
-:root{
+:root {
     --primary-color: #E58411;
     --gray-color: #f7f7f7;
     --white-color: #fff;
@@ -30,7 +41,7 @@ p, a, button,label,select,textarea,span{
 }
 
 /*4. Desktop */
-header{
+header {
     width: 100%;
     position: relative;
     height: 170vh;
@@ -42,23 +53,23 @@ header{
     padding-top: 40px;
 }
 
-.bg-transparente{
+.bg-transparente {
     background: transparent;
 }
 
-header nav .logo{
+header nav .logo {
     color: var(--white-color);
     font-weight: 700;
     font-size: 26px;
     transition: .5s;
 }
 
-header nav .logo:hover{
+header nav .logo:hover {
     color: var(--white-color);
     transform: scale(1.2);
 }
 
-#navbarNav li a{
+#navbarSupportedContent li a {
     color: var(--white-color);
     font-size: var(--fs-text);
     margin: 0 15px;
@@ -67,18 +78,18 @@ header nav .logo:hover{
     transition: .5s;
 }
 
-#navbarNav li a:hover{
+#navbarSupportedContent li a:hover {
     border-bottom: 1px solid var(--white-color);
 }
 
-header .bag-botton{
+header .bag-botton {
     background: transparent;
     border: none;
     color: var(--white-color);
     font-size: 26px;
 }
 
-header .bag-botton .counter-products{
+header .bag-botton .counter-products {
     width: 20px;
     height: 24px;
     background: var(--primary-color);
@@ -90,31 +101,31 @@ header .bag-botton .counter-products{
     right: 76px;
 }
 
-#hero{
+#hero {
     width: 100%;
     text-align: center;
     padding: 90px;
 }
 
-#hero h2{
+#hero h2 {
     font-size: var(--fs-tittle1);
     color: var(--white-color);
     font-weight: 700;
 }
 
-#hero p{
+#hero p {
     color: var(--white-color);
     font-size: var(--fs-text);
     padding: 36px 200px;
 }
 
-#hero form{
+#hero form {
     width: 400px;
     position: relative;
     margin: 0 auto;
 }
 
-#hero form input{
+#hero form input {
     border-radius: 30px;
     padding: 15px 54px 15px 20px;
     width: 360px;
@@ -124,11 +135,11 @@ header .bag-botton .counter-products{
     outline: none;
 }
 
-#hero form input::placeholder{
+#hero form input::placeholder {
     color: var(--white-color);
 }
 
-#hero form button{
+#hero form button {
     width: 40px;
     height: 40px;
     background: var(--primary-color);
@@ -142,47 +153,47 @@ header .bag-botton .counter-products{
 
 /* Estilos Main */
 
-#choosing-us{
+#choosing-us {
     width: 100%;
     position: relative;
     background: var(--white-color);
     padding: 120px 0;
 }
 
-#choosing-us h2{
+#choosing-us h2 {
     font-weight: 700;
     font-size: var(--fs-tittle2);
     color: var(--dark-color);
     margin-top: 20px;
 }
 
-#choosing-us h3{
+#choosing-us h3 {
     font-size: var(--fs-tittle3);
     font-weight: 700;
     color: var(--dark-color);
 }
 
-#choosing-us p{
+#choosing-us p {
     font-size: var(--fs-text);
     color: var(--dark-color);
     margin-top: 20px;
 }
 
-#choosing-us a{
+#choosing-us a {
     color: var(--primary-color);
     text-decoration: none;
 }
 
-#choosing-us a i{
+#choosing-us a i {
     margin-left: 5px;
     transition: .5s;
 }
 
-#choosing-us a:hover i{
+#choosing-us a:hover i {
     margin-left: 12px;
 }
 
-#products{
+#products {
     width: 100%;
     position: relative;
     background: var(--gray-color);
@@ -190,14 +201,14 @@ header .bag-botton .counter-products{
     padding: 50px 0;
 }
 
-#products h2{
+#products h2 {
     font-size: var(--fs-tittle2);
     font-weight: 700;
     color: var(--dark-color);
     margin-bottom: 40px;
 }
 
-#products ul{
+#products ul {
     width: 420px;
     margin: 0 auto;
     background: #eeeeee;
@@ -207,24 +218,24 @@ header .bag-botton .counter-products{
     justify-content: space-between;
 }
 
-#products li button{
+#products li button {
     color: var(--dark-color);
     padding: 10px 20px;
     border: none;
 }
 
-#products li button.active{
+#products li button.active {
     background: var(--white-color);
     border-radius: 50px;
     border: none;
 }
 
 /* section 2 */
-#products .card-product{
+#products .card-product {
     margin: 0 15px;
 }
 
-#products .card-product .cont-img{
+#products .card-product .cont-img {
     background: #e6e6e6;
     position: relative;
     width: 100%;
@@ -232,7 +243,7 @@ header .bag-botton .counter-products{
     border-radius: 20px 20px 0 0;
 }
 
-#products .card-product .cont-img img{
+#products .card-product .cont-img img {
     width: 220px;
     position: absolute;
     top: -70px;
@@ -240,59 +251,59 @@ header .bag-botton .counter-products{
     left: 10px;
 }
 
-#products .slick-list{
+#products .slick-list {
     padding: 150px 0;
 }
 
-#products .cont-info{
+#products .cont-info {
     background: #fff;
     text-align: left;
     padding: 20px;
     border-radius: 0 0 20px 20px;
 }
 
-#products .cont-info p .category{
+#products .cont-info p .category {
     font-size: var(--fs-text);
     color: #1e1e1e;
 }
 
-#products .cont-info h3{
+#products .cont-info h3 {
     font-size: 20px;
     font-weight: 700;
     color: var(--dark-color);
 }
 
-#products .stars i{
+#products .stars i {
     color: gold;
 }
 
-#products .stars{
+#products .stars {
     margin-bottom: 10px;
 }
 
-#products .card-product h4{
+#products .card-product h4 {
     font-size: 22px;
     font-weight: 600;
     display: flex;
     margin: 0;
 }
 
-#products .card-product h4 span{
+#products .card-product h4 span {
     font-size: 15px;
     margin-right: 4px;
 }
 
-#products .card-product button{
-   background: #0d1b39; 
-   width: 48px;
-   height: 48px;
-   border-radius: 50%;
-   border: none;
-   color: var(--white-color);
-   font-size: 24px;
+#products .card-product button {
+    background: #0d1b39;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    color: var(--white-color);
+    font-size: 24px;
 }
 
-#products .slick-arrow{
+#products .slick-arrow {
     background: var(--white-color);
     width: 50px;
     height: 50px;
@@ -302,26 +313,26 @@ header .bag-botton .counter-products{
     border: 1px solid #dbdada;
 }
 
-#products .slick-arrow::before{
+#products .slick-arrow::before {
     color: #0d1b39;
 }
 
-#experiences{
+#experiences {
     width: 100%;
     position: relative;
     padding: 140px 0;
 }
 
-#experiences .cont-imagen img{
+#experiences .cont-imagen img {
     box-shadow: -15px 16px 19px -10px #af7d43;
 }
 
-#experiences .cont-imagen{
+#experiences .cont-imagen {
     position: relative;
     left: -20px;
 }
 
-#experiences .cont-imagen::before{
+#experiences .cont-imagen::before {
     content: "";
     width: 400px;
     height: 400px;
@@ -332,7 +343,7 @@ header .bag-botton .counter-products{
     border-radius: 20px;
 }
 
-#experiences .cont-imagen::after{
+#experiences .cont-imagen::after {
     content: "";
     width: 600px;
     height: 360px;
@@ -344,17 +355,17 @@ header .bag-botton .counter-products{
     border-radius: 20px;
 }
 
-#experiences .cont-info{
+#experiences .cont-info {
     padding: 20px 100px 0 80px;
 }
 
-#experiences .cont-info h3{
+#experiences .cont-info h3 {
     color: var(--primary-color);
     text-transform: uppercase;
     font-size: var(--fs-tittle3);
 }
 
-#experiences .cont-info h2{
+#experiences .cont-info h2 {
     font-size: var(--fs-tittle2);
     font-weight: 700;
     color: var(--dark-color);
@@ -362,29 +373,29 @@ header .bag-botton .counter-products{
     text-transform: capitalize;
 }
 
-#experiences .cont-info p{
+#experiences .cont-info p {
     font-size: var(--fs-text);
     color: var(--dark-color);
     margin-top: 20px;
 }
 
-#experiences .cont-info a{
+#experiences .cont-info a {
     color: var(--primary-color);
     text-decoration: none;
 }
 
 /* Materials Section */
-#materials{
+#materials {
     width: 100%;
     position: relative;
     padding: 50px 0;
 }
 
-#materials .cont-info{
+#materials .cont-info {
     padding-top: 100px;
 }
 
-#materials .cont-info h3{
+#materials .cont-info h3 {
     color: var(--primary-color);
     text-transform: uppercase;
     font-size: var(--fs-tittle3);
@@ -392,7 +403,7 @@ header .bag-botton .counter-products{
 
 }
 
-#materials .cont-info h2{
+#materials .cont-info h2 {
     font-size: var(--fs-tittle2);
     font-weight: 700;
     color: var(--dark-color);
@@ -401,31 +412,31 @@ header .bag-botton .counter-products{
     padding-right: 140px;
 }
 
-#materials .cont-info p{
+#materials .cont-info p {
     font-size: var(--fs-text);
     margin-left: 35px;
     padding-right: 40px;
     margin-top: 15px;
 }
 
-#materials .cont-info a{
+#materials .cont-info a {
     color: var(--primary-color);
     text-decoration: none;
     margin-left: 35px;
 }
 
-#materials .cont-imagenes{
+#materials .cont-imagenes {
     position: relative;
     right: 86px;
 }
 
-#materials .cont-imagenes #img-3{
+#materials .cont-imagenes #img-3 {
     margin: 130px 0 0 50px;
     box-shadow: 0 16px 19px -10px #ba8c43;
     border-radius: 16px 0 0 16px;
 }
 
-#materials .cont-imagenes #img-3::before{
+#materials .cont-imagenes #img-3::before {
     content: "";
     width: 400px;
     height: 400px;
@@ -436,44 +447,44 @@ header .bag-botton .counter-products{
     border-radius: 20px;
 }
 
-#materials .cont-imagenes #img-1{
+#materials .cont-imagenes #img-1 {
     margin-bottom: 30px;
     box-shadow: 0 16px 19px -10px #739fa4;
     border-radius: 16px;
 }
 
-#materials .cont-imagenes #img-2{
+#materials .cont-imagenes #img-2 {
     box-shadow: 0 16px 19px -10px #ab9e62;
     border-radius: 16px;
 }
 
 /* section reviews */
 
-#reviews{
+#reviews {
     width: 100%;
     position: relative;
     text-align: center;
     padding: 80px 0;
 }
 
-#reviews h3{
+#reviews h3 {
     color: var(--primary-color);
     text-transform: uppercase;
     font-size: var(--fs-tittle3);
 }
 
-#reviews h2{
+#reviews h2 {
     font-size: var(--fs-tittle2);
     font-weight: 700;
     color: var(--dark-color);
     text-transform: capitalize;
 }
 
-#reviews .card-reviews{
+#reviews .card-reviews {
     position: relative;
 }
 
-#reviews .card-reviews .cont-info{
+#reviews .card-reviews .cont-info {
     background: var(--white-color);
     position: absolute;
     width: 91%;
@@ -486,7 +497,7 @@ header .bag-botton .counter-products{
     left: 4%;
 }
 
-#reviews .card-reviews .cont-info img{
+#reviews .card-reviews .cont-info img {
     position: absolute;
     top: -25px;
     left: 0;
@@ -496,29 +507,29 @@ header .bag-botton .counter-products{
     border-radius: 50%;
 }
 
-#reviews .card-reviews .cont-info h4{
+#reviews .card-reviews .cont-info h4 {
     font-size: var(--fs-tittle4);
     color: var(--dark-color);
     margin-bottom: 10px;
     font-weight: 700;
 }
 
-#reviews .card-reviews .cont-info h5{
+#reviews .card-reviews .cont-info h5 {
     font-size: 12px;
     color: #1e1e1e;
     font-weight: 400;
 }
 
-#reviews .card-reviews .cont-info .stars i{
+#reviews .card-reviews .cont-info .stars i {
     color: gold;
     letter-spacing: 4px;
 }
 
-#reviews .card-reviews .cont-info .stars i:nth-child(5){
+#reviews .card-reviews .cont-info .stars i:nth-child(5) {
     opacity: 0.2;
 }
 
-#reviews .slick-arrow{
+#reviews .slick-arrow {
     background: var(--white-color);
     width: 50px;
     height: 50px;
@@ -528,45 +539,45 @@ header .bag-botton .counter-products{
     border: 1px solid #dbdada;
 }
 
-#reviews .slick-arrow::before{
+#reviews .slick-arrow::before {
     color: #0d1b39;
 }
 
-#reviews .slick-slide{
+#reviews .slick-slide {
     display: flex;
     justify-content: center;
 }
 
 /* footer */
 
-footer{
+footer {
     background: #f7f7f7;
 }
 
-footer .file1{
+footer .file1 {
     margin-top: 50px;
 }
 
-footer .file2{
+footer .file2 {
     margin-top: 50px;
     padding: 20px 0;
 }
 
-footer .file2 h5{
+footer .file2 h5 {
     margin-bottom: 18px;
 }
 
-footer .file3{
+footer .file3 {
     margin-top: 50px;
     padding: 20px 0 0 40px;
 }
 
-footer .file4{
+footer .file4 {
     margin-top: 50px;
     padding: 20px 0 0 40px;
 }
 
-footer #logo{
+footer #logo {
     text-decoration: none;
     color: var(--dark-color);
     font-weight: 700;
@@ -574,144 +585,182 @@ footer #logo{
     display: block;
 }
 
-footer h5{
+footer h5 {
     color: var(--primary-color);
     font-size: var(--fs-tittle4);
 }
 
-footer .file1 p{
+footer .file1 p {
     margin-top: 26px;
     font-size: var(--fs-text);
     padding-right: 150px;
 
 }
 
-footer a{
+footer a {
     color: var(--dark-color);
     text-decoration: none;
     display: block;
     margin: 15px 0 15px 0;
 }
 
-footer span{
+footer span {
     margin-left: 10px;
 }
 
-footer .miyu{
+footer .miyu {
     padding: 20px;
 }
 
-footer .miyu p{
+footer .miyu p {
     padding: 16px;
 }
 
 /*5. tablet */
-@media screen and (min-width:768px) and (max-width: 1080px){
+@media screen and (min-width:768px) and (max-width: 1080px) {
 
-    header{
+    header {
         height: 100vh;
     }
 
-    html, body {
+    html,
+    body {
         overflow-x: hidden;
     }
 
-    #experiences .cont-imagen img{
+    #experiences .cont-imagen img {
         width: 350px;
     }
 
-    #experiences .cont-imagen::after{
+    #experiences .cont-imagen::after {
         left: -40px;
         width: 300px;
         height: 260px;
     }
 
-    #experiences .cont-imagen::before{
+    #experiences .cont-imagen::before {
         top: -40px;
         right: 60px;
         height: 100px;
     }
 
-    #experiences .cont-info h3{
+    #experiences .cont-info h3 {
         font-size: 18px;
     }
 
-    #experiences .cont-info h2{
+    #experiences .cont-info h2 {
         font-size: 32px;
         margin-bottom: 0px;
     }
 
-    #experiences .cont-info{
-        padding: 20px 30px ;
+    #experiences .cont-info {
+        padding: 20px 30px;
     }
 
-    #materials .cont-info{
+    #materials .cont-info {
         padding: 20px;
     }
 
-    #materials .cont-info h3{
+    #materials .cont-info h3 {
         font-size: 18px;
     }
 
-    #materials .cont-info h2{
+    #materials .cont-info h2 {
         font-size: 32px;
         padding-right: 80px;
         margin-left: 5px;
     }
 
-    #materials .cont-info p{
+    #materials .cont-info p {
         padding-right: 70px;
         margin-left: 5px;
     }
 
-    #materials .cont-imagenes #img-1{
+    #materials .cont-imagenes #img-1 {
         width: 150px;
     }
 
-    #materials .cont-imagenes #img-2{
+    #materials .cont-imagenes #img-2 {
         width: 160px;
     }
 
-    #materials .cont-imagenes #img-3{
+    #materials .cont-imagenes #img-3 {
         width: 310px;
         margin: 80px 0 0 45px;
     }
 
-    #reviews .card-reviews{
+    #reviews .card-reviews {
         width: 1000px;
         height: 440px;
     }
 
-    footer .file1 p{
+    footer .file1 p {
         padding-right: 20px;
     }
 
-    footer .file3{
+    footer .file3 {
         padding: 20px 0 0 50px;
     }
 
-    footer .file4{
+    footer .file4 {
         padding: 20px 0 0 10px;
     }
 
-    footer .file1 p{
+    footer .file1 p {
         font-size: 14px;
     }
 
-    footer p{
+    footer p {
         font-size: 14px;
     }
 
-    header .bag-botton .counter-products{
+    header .bag-botton .counter-products {
         right: 55px;
     }
 
-    header .bag-botton{
+    header .bag-botton {
         display: none;
     }
 
+    .navbar-toggler {
+        border: 1px solid var(--white-color); 
+    }
+
+    .navbar-toggler:focus {
+        outline: none !important;
+        box-shadow: none !important;
+    }
+
+    .navbar-toggler-icon {
+        background-image: none; /* quitamos el SVG por defecto */
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+        -webkit-mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        -webkit-mask-size: contain;
+        background-color: var(--white-color); /* aquí le das el color */
+    }
+
+    #hero p{
+        padding: 36px 100px;
+    }
+
+    #products .card-product .cont-img img{
+        left: -10px;
+    }
+
+    #navbarSupportedContent {
+    position: absolute;
+    top: 65px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    width: 300px;
+    z-index: 1000;
+  }
 }
+
 /*6. smarphone */
-@media screen and (min-width:320px) and (max-width:767px){
+@media screen and (min-width:320px) and (max-width:767px) {
 
 }
