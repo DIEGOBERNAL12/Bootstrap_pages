@@ -415,7 +415,7 @@ header .bag-botton .counter-products {
 #materials .cont-info p {
     font-size: var(--fs-text);
     margin-left: 35px;
-    padding-right: 40px;
+    padding-right: 120px;
     margin-top: 15px;
 }
 
@@ -762,5 +762,211 @@ footer .miyu p {
 
 /*6. smarphone */
 @media screen and (min-width:320px) and (max-width:767px) {
+    html, body {
+        overflow-x: hidden;
+    }
+
+    header .bag-botton .counter-products{
+        right: 30px;
+    }
+
+    header .bag-botton{
+        display: none;
+    }
+
+    header nav .logo:hover{
+        font-size: 20px;
+        padding-left: 24px;
+    }
+
+    .navbar-toggler-icon {
+        background-image: none; /* quitamos el SVG por defecto */
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+        -webkit-mask-repeat: no-repeat;
+        -webkit-mask-position: center;
+        -webkit-mask-size: contain;
+        background-color: var(--white-color); /* aquí le das el color */
+    }
+
+    #navbarSupportedContent {
+    position: absolute;
+    top: 65px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px;
+    border-radius: 10px;
+    width: 180px;
+    z-index: 1000;
+    }
+
+    #hero h2{
+        font-size: var(--fs-tittle2);
+    }
+
+    #hero p{
+        padding: 30px 10px;
+    }
+
+    #hero form{
+        position: absolute;
+        left: 20px;
+    }
+
+    header {
+        height: 80vh;
+    }
+
+    #choosing-us{
+        padding: 80px 0;
+    }
+
+    #choosing-us h2{
+        font-size: 30px;
+        text-align: center;
+    }
+
+    #choosing-us h3{
+        font-size: 20px;
+        text-align: center;
+        padding-top: 30px;
+    }
+
+    #choosing-us p{
+        padding: 2px 20px;
+        text-align: center;
+        font-size: 15px;
+        margin: 4px 0;
+    }
+
+    #choosing-us a{
+        margin-left: 150px;
+    }
+
+    #products ul{
+        width: 400px;
+    }
+
+    #products h2{
+        font-size: 30px;
+    }
+
+    .slick-slider{
+        width: 90%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    #products .card-product .cont-img img{
+        left: 50px;
+    }
+
+    #products .slick-list{
+        padding: 80px 0;
+    }
+
+    #experiences .cont-imagen img{
+        display: none;
+    }
+
+    #experiences .cont-info h3{
+        font-size: 20px;
+        text-align: center;
+    }
+
+    #experiences .cont-info{
+        padding: 20px 50px;
+    }
+
+    #experiences .cont-info h2{
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 2px;
+    }
+
+    #experiences .cont-info p{
+        text-align: center;
+        font-size: 15px;
+    }
+
+    #experiences{
+        padding: 100px 0;
+    }
+
+    #materials .cont-info{
+        padding: 40px;
+    }
+
+    #materials .cont-info h3{
+        font-size: 20px;
+        text-align: center;
+        margin: 0;
+    }
+
+    #materials .cont-info h2{
+        font-size: 30px;
+        text-align: center;
+        margin: 0;
+        padding: 0 30px;
+    }
+
+    #materials .cont-info p{
+        font-size: 15px;
+        text-align: center;
+    }
+
+    #materials .cont-imagenes #img-1{
+        position: absolute;
+        left: 60px;
+        top: 10px;
+        width: 180px;
+        margin-left: 70px;
+    }
+
+    #materials .cont-imagenes #img-2{
+        position: absolute;
+        left: 330px;
+        width: 140px;
+    }
+
+    #materials .cont-imagenes #img-3{
+        display: none;
+    }
+
+    #reviews{
+        padding-top: 220px;
+    }
+
+    #reviews h3{
+        text-align: center;
+        font-size: 20px;
+    }
+
+    #reviews h2{
+        font-size: 30px;
+    }
+
+
+    .slick-list {
+        padding: 0 -10px;
+        border-radius: 30px;
+    }
+
+    footer .file2{
+        display: none;
+    }
+
+    footer .file3{
+        display: none;
+    }
+
+    footer .miyu{
+        display: flex;
+        padding: 0;
+    }
+
+    footer .file1 p{
+        padding: 0;
+        margin-top: 0;
+    }
 
 }
